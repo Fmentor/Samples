@@ -152,6 +152,10 @@ $('qopts').onclick=e=>{const b=e.target.closest('button');if(!b||busy)return;bus
  const nx=S.n%2?(S.n<5?'अब नया विषय।':''):ok?'अगला सवाल थोड़ा कठिन होगा।':'अगला सवाल इसी विषय पर आसान होगा।';
  $('qfb').innerHTML=`<div class="fb"><b>${ok?'सही जवाब':'यह सही नहीं है'}</b><p>${esc(q.w)}</p>${nx?`<p><b>${nx}</b></p>`:''}</div><button class="go" id="nx" style="margin-top:14px">${S.n<5?'अगला सवाल':'नतीजा देखें'}</button>`;
  $('nx').onclick=()=>{S.n++;ask();if(S.v==='quiz'){scrollTo(0,0);$('qt').focus({preventScroll:true})}};$('nx').scrollIntoView({block:'nearest'})};
+/* IMAGES: put hero.jpg (1440x864) and scene.jpg (1280x720) beside this file and they replace the drawings. If a file is missing, the drawing stays. */
+for(const[sel,src,ratio,cap]of[['#start svg','hero.jpg','5/3',''],['#scene svg','scene.jpg','16/9','बाएँ से: मीना, ग्राहक और आप']]){const g=document.querySelector(sel),m=new Image();m.alt=g.getAttribute('aria-label');
+ m.style.cssText=`display:block;width:100%;max-width:720px;margin:auto;aspect-ratio:${ratio};object-fit:cover`+(cap?';border-radius:12px':'');
+ m.onload=()=>{g.replaceWith(m);if(cap)m.insertAdjacentHTML('afterend',`<p class="small">${cap}</p>`)};m.src=src}
 const state=t=>{const a=S.log[t*2],b=S.log[t*2+1];return!a||!b?'':a.ok&&b.ok?'मज़बूत':a.ok||b.ok?'अच्छी शुरुआत':'दोबारा सीखें'};
 function result(){$('rlist').innerHTML=TOP.map((x,t)=>`<div><span>${x}</span><b>${state(t)}</b></div>`).join('')}
 function hr(){$('bars').innerHTML=[[2,48],[1,36],[0,24]].map(([t,n])=>`<div class="row"><span><span>${TEN[t]}</span><b>${n/96*100}%</b></span><u><i style="width:${n/96*100}%"></i></u></div>`).join('');
