@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PoSH सोलर डेमो</title>
+<meta name="claude:search" content="A Hindi PoSH (prevention of sexual harassment) learning demo for solar field staff by Fundamentor. The learner watches a short animated clip, chooses what to do in a rooftop scenario, watches a second clip on making a complaint, then answers six questions that get harder or easier with each answer. Pink, black and white mobile page with an illustrated solar rooftop, plus an HR view and a bilingual question review sheet.">
+<meta property="og:title" content="काम पर सम्मान, हर साइट पर">
+<meta property="og:description" content="दो छोटे वीडियो, एक सच्ची-सी स्थिति और छह सवाल। हिंदी में।">
+<!-- For the WhatsApp preview picture: change this to the page's real address if it differs -->
+<meta property="og:image" content="https://fmentor.github.io/Samples/posh-solar/preview.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--pink:#ff4f9a;--soft:#ffe1ee;--ink:#141114;--deep:#b3125c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.55 "Anek Devanagari","Noto Sans Devanagari","Kohinoor Devanagari",FreeSans,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:800}h1{font-size:clamp(34px,9vw,52px)}h2{font-size:clamp(26px,6.5vw,36px)}h3{font-size:20px}p{margin:0}
+main{max-width:720px;margin:auto;padding:20px 18px 48px}section{display:grid;gap:18px}section[hidden]{display:none}
+button{font:inherit;cursor:pointer;min-height:48px;color:inherit}:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+.go{background:var(--ink);color:#fff;border:0;border-radius:12px;padding:12px 22px;font-weight:600;font-size:20px;width:100%}
+.txt{background:none;border:0;text-decoration:underline;text-underline-offset:4px;padding:8px 0;justify-self:start}
+.small{font-size:15px;color:#544a50}.lead{font-size:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{display:flex;align-items:center;gap:8px;padding:10px 18px;max-width:720px;margin:auto;font-weight:600;font-size:17px}header img{width:34px}
+header span:last-child{margin-left:auto;font-weight:400;font-size:15px}
+#bar{height:6px;background:var(--soft)}#bar i{display:block;height:100%;width:0;background:var(--pink);transition:width .3s}
+</style>
+<header><img src="logo.png" alt=""><span>Fundamentor</span><span id="where">डेमो</span></header>
+<div id="bar"><i></i></div>
+
+<style>
+#start{padding:0}.hero{background:var(--pink)}.hero svg{display:block;width:100%;max-width:720px;margin:auto}
+#start .in{max-width:720px;margin:auto;padding:22px 18px 40px;display:grid;gap:16px;width:100%}
+</style>
+<section id="start">
+<div class="hero"><svg viewBox="0 0 720 430" role="img" aria-label="छत पर सोलर पैनल लगाती एक महिला तकनीशियन">
+<circle cx="560" cy="120" r="74" fill="#fff"/><circle cx="560" cy="120" r="104" fill="#fff" opacity=".25"/>
+<path d="M0 250h70v-50h80v30h60v-60h70v80h90v-40h80v60h90v-50h70v30h110v180H0z" fill="#ff86ba"/>
+<path d="M0 330h720v100H0z" fill="#fff"/><path d="M0 330h720v14H0z" fill="#ffc4dc"/>
+<g id="pv"><path d="M70 360 150 210h210l-50 150z" fill="#141114"/><path d="M103 298h228M126 254h219M140 360l62-150M210 360l53-150M275 360l45-150" stroke="#ff9cc6" stroke-width="3"/><path d="M110 360v26M285 360v26" stroke="#141114" stroke-width="8"/></g>
+<path d="M590 360 640 225h110v135z" fill="#141114"/><path d="M607 314h140M625 268h120M655 360l40-135" stroke="#ff9cc6" stroke-width="3"/>
+<g><path d="M428 388l6-92h54l8 92h-24l-10-62-10 62z" fill="#34262e"/><path d="M420 388h34v12h-40zM470 388h34l8 12h-42z" fill="#141114"/>
+<path d="M424 306c-4-56 4-88 36-88s42 32 38 88z" fill="#fff"/><path d="M430 262h64v12h-64zM430 284h66v10h-66z" fill="#b3125c"/>
+<path d="M430 236c-28 12-54 18-84 12l-3 15c38 9 66 4 94-8z" fill="#fff"/><circle cx="342" cy="256" r="10" fill="#8a5038"/><path d="M322 236l26 26-6 6-26-26z" fill="#141114"/>
+<path d="M488 236c18 20 22 42 14 66l-14-3c5-20 0-34-12-46z" fill="#fff"/><circle cx="494" cy="304" r="9" fill="#8a5038"/>
+<path d="M449 204h22v20h-22z" fill="#74402c"/><path d="M432 172c0-24 56-24 56 0v14c0 34-56 34-56 0z" fill="#8a5038"/><path d="M478 172c16 6 18 40 6 62-8-10-12-36-6-62z" fill="#141114"/>
+<path d="M426 172c0-44 68-44 68 0z" fill="#141114"/><path d="M418 170h80v8h-80z" fill="#141114"/><path d="M455 140h10v30h-10z" fill="#ff4f9a"/>
+<path d="M440 188h7M462 188h7" stroke="#141114" stroke-width="4" stroke-linecap="round"/><path d="M446 201c6 4 12 4 17 0" stroke="#141114" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg></div>
+<div class="in"><h1>काम पर सम्मान, हर साइट पर</h1><p class="lead">दो छोटे वीडियो देखिए, एक स्थिति में फ़ैसला लीजिए और छह सवालों के जवाब दीजिए।</p>
+<button class="go" data-to="video">शुरू करें</button>
+<p class="small">यह डेमो है। आपका नाम नहीं पूछा जाता और जवाब कहीं भेजे नहीं जाते। वीडियो में उत्पीड़न के दृश्य हैं। आप कभी भी रुक सकते हैं।</p></div>
+</section>
+
+<main>
+<style>video{width:100%;aspect-ratio:16/9;background:#141114;border-radius:12px;display:block}</style>
+<section id="video" hidden><h2>राधा की कहानी</h2><p>राधा कपड़े की फ़ैक्टरी में काम करती है। देखिए, उसका मैनेजर क्या करता है।</p>
+<video id="clip" controls playsinline preload="metadata" poster="poster.jpg" src="clip.mp4"></video><button class="txt" data-full="clip" data-src="full1.mp4">पूरा वीडियो देखें (4:46)</button>
+<p>ऐसा किसी भी काम की जगह हो सकता है, सोलर साइट पर भी।</p><button class="go" data-to="scene">आगे बढ़ें</button></section>
+
+<style>
+.opts{display:grid;gap:10px}.opts button{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:12px 16px;text-align:start;line-height:1.4}
+.opts button:disabled{cursor:default;color:var(--ink);opacity:1}.opts .ok{background:var(--ink);color:#fff!important}.opts .no{border-style:dashed;background:var(--soft)}
+.fb{background:var(--soft);border-radius:12px;padding:16px;display:grid;gap:6px}
+.pic{background:var(--soft);border-radius:12px;width:100%;display:block}
+</style>
+<section id="scene" hidden><h2>ग्राहक की छत पर</h2>
+<svg class="pic" viewBox="0 0 680 230" role="img" aria-label="छत पर मीना, ग्राहक और आप">
+<path d="M0 185h680v45H0z" fill="#fff"/><path d="M30 185 80 95h150l-34 90z" fill="#141114"/><path d="M52 146h158M66 118h154M95 185l36-90M145 185l32-90" stroke="#ff9cc6" stroke-width="3"/>
+<g id="ppl"></g></svg>
+<p class="lead">आप और आपकी साथी मीना एक घर की छत पर सोलर पैनल लगा रहे हैं। ग्राहक मीना के शरीर पर बार-बार टिप्पणी करता है। मीना चुप है और असहज दिख रही है।</p>
+<h3>आप क्या करेंगे?</h3><div class="opts" id="sopts"></div><div id="sfb" aria-live="polite"></div></section>
+
+<section id="video2" hidden><h2>राधा शिकायत करती है</h2><p>राधा और उसकी साथी मदद माँगने जाती हैं। देखिए, शिकायत में क्या लिखना है और कब तक देनी है।</p>
+<video id="clip2" controls playsinline preload="metadata" poster="poster2.jpg" src="clip2.mp4"></video><button class="txt" data-full="clip2" data-src="full2.mp4">पूरा वीडियो देखें (6:32)</button>
+<div class="fb" id="fix" hidden><b>इस वीडियो में दो सुधार</b><p>5:24: समिति की सिफ़ारिश पर कंपनी को 60 दिन के भीतर कार्रवाई करनी होती है, 90 दिन में नहीं।</p><p>5:00: महिला के लिखित अनुरोध पर समिति उसके या आरोपी के तबादले और महिला की छुट्टी की सिफ़ारिश कर सकती है।</p></div>
+<p>वीडियो में जिसे ICC कहा गया है, वही आंतरिक समिति (IC) है।</p><button class="go" data-to="quiz">अब छह सवाल</button></section>
+
+<style>
+.lvl{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:16px}.lvl b{display:flex;gap:4px;align-items:center;font-weight:600}
+.lvl i{width:12px;height:12px;border-radius:50%;border:2px solid var(--ink)}.lvl i.on{background:var(--pink)}
+</style>
+<section id="quiz" hidden><div class="lvl"><span id="qn"></span><b id="ql"></b></div><h2 id="qt" tabindex="-1" style="outline:0;font-size:clamp(22px,5.6vw,28px);line-height:1.4"></h2>
+<button class="txt" id="say" hidden>सवाल सुनें</button><div class="opts" id="qopts"></div><div id="qfb" aria-live="polite"></div></section>
+
+<style>
+.res{display:grid;gap:0}.res div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:2px solid var(--soft)}.res b{text-align:end}
+ol{margin:0;padding-inline-start:1.4em;display:grid;gap:8px}.ic{border:2px dashed var(--deep);border-radius:12px;padding:14px 16px}
+</style>
+<section id="result" hidden><h2>आपने पूरा कर लिया</h2><div class="res" id="rlist"></div>
+<h2>अगर आपके साथ ऐसा हो</h2><ol><li>घटना की तारीख़, जगह और गवाह लिख लें। मैसेज और फ़ोटो संभालकर रखें।</li><li>आंतरिक समिति (Internal Committee, IC) को लिखित शिकायत दें। लिखने में मुश्किल हो, तो समिति मदद करेगी।</li><li>शिकायत घटना के 3 महीने के भीतर करें। ठोस कारण हो, तो समिति 3 महीने तक और बढ़ा सकती है।</li><li>अभी ख़तरा हो, तो 112 पर फ़ोन करें।</li></ol>
+<p class="ic"><b>आपकी कंपनी की IC</b><br>सदस्यों के नाम और फ़ोन नंबर यहाँ आएँगे।</p>
+<button class="go" id="again">फिर से करें</button><button class="txt" data-to="hr" lang="en">See the HR view</button></section>
+
+<style>
+.tag{background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;font-size:16px}
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.big div{background:var(--soft);border-radius:12px;padding:14px}.big strong{display:block;font-size:40px;line-height:1.1}
+.row{display:grid;gap:4px;margin-bottom:12px}.row span{display:flex;justify-content:space-between;gap:10px}.row u{display:block;height:18px;background:var(--soft);border-radius:4px;overflow:hidden}.row u i{display:block;height:100%;background:var(--pink)}
+.steps{display:grid;gap:8px}.steps p{border-inline-start:0;background:#f5f1f3;border-radius:10px;padding:10px 14px;font-size:16px}
+</style>
+<section id="hr" lang="en" hidden><h2>Reporting is the topic to fix first</h2><p class="tag">Sample data for the demo. No real employees.</p>
+<div class="big"><div><strong>96</strong>of 120 completed</div><div><strong>80%</strong>completion</div></div>
+<div><h3 style="margin-bottom:10px">Needed the easier question, by topic</h3><div id="bars"></div><p class="small">Share of the 96 who completed. HR sees topics at group level, not each person's wrong answers.</p></div>
+<div><h3 style="margin-bottom:10px">Path taken in this session</h3><div class="steps" id="path"></div></div>
+<div><h3 style="margin-bottom:10px">Proposed Disprz sync (not connected)</h3><div class="steps"><p>Learner ID and language</p><p>Module completed, with date and time</p><p>Level reached in each topic</p></div><p class="small" style="margin-top:8px">To be confirmed against the client's own Disprz API access.</p></div>
+<button class="go" id="again2">Start the learner journey</button></section>
+
+<style>.rv{border-top:2px solid var(--ink);padding-top:14px;display:grid;gap:8px}.rv ul{margin:0;padding-inline-start:1.2em}.rv [lang=en]{font-size:16px;color:#4a3f46}</style>
+<section id="review" hidden><h2 lang="en">Content review sheet</h2><p lang="en">Draft, awaiting review by a fluent Hindi reader and a PoSH-qualified person. Section numbers refer to the Sexual Harassment of Women at Workplace Act, 2013.</p><div id="rv" style="display:grid;gap:22px"></div></section>
+</main>
+
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const man=(x,c,h,m)=>`<g transform="translate(${x} 60)"><path d="M-22 150v-48c0-34 44-34 44 0v48z" fill="${c}"/><circle cy="44" r="19" fill="${m}"/>${h?`<path d="M-24 40c0-32 48-32 48 0z" fill="#141114"/><path d="M-4 16h8v24h-8z" fill="#ff4f9a"/>`:`<path d="M-20 42c0-28 40-28 40 0-10-10-28-10-40 0z" fill="#34262e"/>`}</g>`;
+$('ppl').innerHTML=man(320,'#ff4f9a',1,'#8a5038')+man(430,'#7a6a72',0,'#a4674a')+man(590,'#141114',1,'#8a5038')+
+ '<path d="M462 72h72v30h-52l-14 12z" fill="#fff"/><path d="M476 87h44" stroke="#b3125c" stroke-width="5" stroke-dasharray="6 6"/>'+
+ ['मीना,320','ग्राहक,430','आप,590'].map(s=>{const[a,x]=s.split(',');return`<text x="${x}" y="224" text-anchor="middle" font-size="26" font-weight="600">${a}</text>`}).join('');
+
+/* CONTENT: edit scenario and questions here. The first option (a[0]) is always the right one; the page shuffles them. */
+const SC=[
+ {t:'काम रोकना, मीना को वहाँ से हटने का मौक़ा देना और उससे पूछना कि वह क्या चाहती है।',ok:1,f:'यह सही क़दम है। पहले मीना की सुरक्षा, फिर उसकी इच्छा। उसे बताइए कि वह आंतरिक समिति (IC) में शिकायत कर सकती है और आप गवाह बन सकते हैं।',e:'Step in, pause the work, let Meena move away and ask what she wants. (Right: safety first, then her wishes; tell her about the IC and offer to be a witness.)'},
+ {t:'कुछ न कहना, क्योंकि ग्राहक नाराज़ हो जाएगा।',f:'चुप रहने से मीना अकेली पड़ जाती है और ग्राहक को लगता है कि यह ठीक है। कोई भी ऑर्डर उसकी सुरक्षा से बड़ा नहीं है।',e:'Say nothing, the customer will be upset. (Silence isolates Meena; no order matters more than her safety.)'},
+ {t:'ग्राहक से झगड़ा करना।',f:'गुस्सा समझ में आता है, लेकिन झगड़े से मीना का ख़तरा बढ़ सकता है। पहले उसे सुरक्षित जगह ले जाएँ, फिर उससे पूछकर आगे बढ़ें।',e:'Fight with the customer. (Anger is understandable, but it can raise the risk to Meena; get her to safety first.)'}];
+const TOP=['उत्पीड़न पहचानना','काम की जगह समझना','शिकायत करना'],TEN=['Recognising harassment','What counts as the workplace','Reporting'],LV=['आसान','मध्यम','कठिन'],LE=['Easy','Medium','Hard'];
+const Q=[[
+ {q:'एक साथी, महिला तकनीशियन के मना करने पर भी बार-बार उसके कंधे पर हाथ रखता है। कहता है, “मैं तो दोस्त हूँ।” यह क्या है?',a:['अनचाहा स्पर्श, जो यौन उत्पीड़न हो सकता है','दोस्ती, क्योंकि उसका इरादा बुरा नहीं','छोटी बात, जिसे भूल जाना चाहिए'],w:'मना करने के बाद भी छूना अनचाहा व्यवहार है। “मैं दोस्त हूँ” कहने से वह ठीक नहीं हो जाता।',e:['A colleague keeps putting his hand on a technician’s shoulder after she has said no, saying “I’m a friend.” What is this?','Unwelcome touch, which can be sexual harassment','Friendship, his intent is not bad','A small thing to forget'],s:'Section 2(n)'},
+ {q:'सुपरवाइज़र टीम के WhatsApp ग्रुप में अश्लील चुटकुले भेजता है। महिला साथियों को यह बुरा लगता है। उसने किसी को छुआ नहीं। क्या यह यौन उत्पीड़न हो सकता है?',a:['हाँ, शब्द और मैसेज भी उत्पीड़न हो सकते हैं','नहीं, क्योंकि उसने किसी को छुआ नहीं','नहीं, क्योंकि यह फ़ोन पर हुआ'],w:'अनचाही यौन टिप्पणी, चुटकुले, तस्वीरें और मैसेज भी यौन उत्पीड़न हो सकते हैं। छूना ज़रूरी नहीं है।',e:['A supervisor sends vulgar jokes to the team WhatsApp group. Women colleagues find it offensive. He touched no one. Can this be sexual harassment?','Yes, words and messages can be harassment too','No, he touched no one','No, it happened on the phone'],s:'Section 2(n)'},
+ {q:'साइट इंचार्ज कहता है, “शाम को मेरे साथ बाहर चलो, तो घर के पास वाली साइट दिला दूँगा।” वह मना कर देती है और उसका कोई नुक़सान नहीं होता। क्या वह शिकायत कर सकती है?',a:['हाँ, ऐसे फ़ायदे का लालच देना भी उत्पीड़न हो सकता है','नहीं, क्योंकि उसका कोई नुक़सान नहीं हुआ','नहीं, क्योंकि उसने मना कर दिया और बात ख़त्म हुई'],w:'यौन व्यवहार के बदले काम में फ़ायदे का इशारा भी क़ानून में आता है। नुक़सान होने का इंतज़ार ज़रूरी नहीं है।',e:['A site in-charge says, “Come out with me this evening and I’ll get you the site near your home.” She refuses and suffers no loss. Can she complain?','Yes, offering such a benefit can itself be harassment','No, she suffered no loss','No, she refused and it ended there'],s:'Sections 2(n), 3(2)(i)'}],[
+ {q:'PoSH क़ानून की सुरक्षा कहाँ मिलती है?',a:['ऑफ़िस, साइट और काम के लिए जाने वाली हर जगह','सिर्फ़ कंपनी के ऑफ़िस में','सिर्फ़ वहाँ, जहाँ कैमरा लगा हो'],w:'काम के सिलसिले में आप जहाँ जाते हैं, वह भी कार्यस्थल माना जाता है।',e:['Where does the PoSH law protect you?','At the office, the site and every place you visit for work','Only in the company office','Only where there is a camera'],s:'Section 2(o)'},
+ {q:'ग्राहक के घर पैनल लगाते समय ग्राहक, महिला तकनीशियन से बार-बार यौन इशारों वाली बातें करता है। क्या PoSH क़ानून यहाँ लागू हो सकता है?',a:['हाँ, काम के लिए गए हैं, तो ग्राहक का घर भी कार्यस्थल है','नहीं, यह ग्राहक का निजी घर है','नहीं, ग्राहक कंपनी का कर्मचारी नहीं है'],w:'काम के दौरान ग्राहक का घर भी कार्यस्थल है। बाहरी व्यक्ति के मामले में भी कंपनी को मदद करनी होती है।',e:['During an installation at a customer’s home, the customer repeatedly makes sexual hints to a woman technician. Can the PoSH law apply?','Yes, a customer’s home is a workplace when you are there for work','No, it is his private home','No, he is not a company employee'],s:'Sections 2(o)(v), 19(a), 19(h)'},
+ {q:'ठेके पर काम करने वाली महिला हेल्पर कंपनी की गाड़ी से साइट जा रही है। ड्राइवर उस पर भद्दी यौन टिप्पणी करता है। क्या उसे PoSH की सुरक्षा मिलेगी?',a:['हाँ, ठेका कर्मचारी और कंपनी की गाड़ी, दोनों क़ानून में आते हैं','नहीं, वह कंपनी की पक्की कर्मचारी नहीं है','नहीं, काम साइट पर पहुँचकर शुरू होता है'],w:'ठेका, अस्थायी, दिहाड़ी और ट्रेनी कर्मचारी भी सुरक्षित हैं। कंपनी की दी हुई गाड़ी भी कार्यस्थल का हिस्सा है।',e:['A contract helper is travelling to site in a company vehicle. The driver makes a crude sexual remark. Is she protected under PoSH?','Yes, contract workers and company transport are both covered','No, she is not a permanent employee','No, work starts only at the site'],s:'Sections 2(f), 2(o)(v)'}],[
+ {q:'आपकी साथी बताती है कि उसके साथ उत्पीड़न हुआ है। सबसे पहले क्या करेंगे?',a:['ध्यान से सुनना और बताना कि वह IC में शिकायत कर सकती है','टीम में सबको बताना, ताकि सब सावधान रहें','कहना कि सबूत नहीं है, तो चुप रहो'],w:'उसकी बात सुनिए, दोष मत दीजिए और बात गोपनीय रखिए। शिकायत का फ़ैसला उसका है।',e:['A colleague tells you she was harassed. What do you do first?','Listen carefully and tell her she can complain to the IC','Tell the whole team so they are careful','Tell her to stay quiet without proof'],s:'Good practice; confidentiality of proceedings: Section 16'},
+ {q:'यौन उत्पीड़न की शिकायत की जाँच कंपनी में कौन करता है?',a:['आंतरिक समिति (Internal Committee, IC)','सिर्फ़ साइट सुपरवाइज़र','टीम का WhatsApp ग्रुप'],w:'जाँच का काम आंतरिक समिति का है। सुपरवाइज़र को बताने से मदद मिल सकती है, लेकिन वह समिति की जगह नहीं ले सकता।',e:['Who in the company inquires into a sexual harassment complaint?','The Internal Committee (IC)','Only the site supervisor','The team WhatsApp group'],s:'Sections 4, 9, 11'},
+ {q:'घटना को दो महीने हो चुके हैं। महिला को लिखने में मुश्किल होती है। अब क्या हो सकता है?',a:['वह शिकायत कर सकती है और IC लिखने में मदद करेगी','बहुत देर हो गई, अब शिकायत नहीं हो सकती','ख़ुद लिखे बिना शिकायत हो ही नहीं सकती'],w:'आम तौर पर 3 महीने के भीतर शिकायत करनी होती है। ठोस कारण होने पर समिति 3 महीने तक और दे सकती है। लिखने में मदद देना समिति का काम है।',e:['Two months have passed since the incident and she finds writing difficult. What is possible now?','She can complain, and the IC will help her write it','Too late, no complaint is possible','No complaint is possible unless she writes it herself'],s:'Section 9(1) and provisos'}]];
+
+let S={v:'start',n:0,log:[]},busy=0;
+const V=['start','video','scene','video2','quiz','result','hr','review'],PR={start:0,video:12,scene:24,video2:34,quiz:40,result:100,hr:0,review:0};
+const mix=n=>{const a=[...Array(n).keys()];for(let i=n-1;i;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const bar=p=>document.querySelector('#bar i').style.width=p+'%';
+function show(v){S.v=v;for(const x of V)$(x).hidden=x!==v;bar(PR[v]);for(const i of ['clip','clip2'])$(i).pause();if(window.speechSynthesis)speechSynthesis.cancel();
+ $('where').textContent=v==='hr'?'HR view':v==='review'?'Review':'डेमो';if(v==='scene')scene();if(v==='quiz')ask();if(v==='result')result();if(v==='hr')hr();scrollTo(0,0)}
+function scene(){$('sfb').innerHTML='';$('sopts').innerHTML=mix(3).map(i=>`<button data-s="${i}">${esc(SC[i].t)}</button>`).join('')}
+$('sopts').onclick=e=>{const b=e.target.closest('button');if(!b)return;const o=SC[b.dataset.s];for(const x of $('sopts').children)x.className='';b.className=o.ok?'ok':'no';
+ $('sfb').innerHTML=`<div class="fb"><b>${o.ok?'सही फ़ैसला':'ज़रा और सोचिए'}</b><p>${esc(o.f)}</p>${o.ok?'':'<p>दूसरा विकल्प चुनकर देखिए।</p>'}</div>`+(o.ok?'<button class="go" style="margin-top:14px" data-to="video2">आगे बढ़ें</button>':'');$('sfb').scrollIntoView({block:'nearest'})};
+/* ADAPTIVE RULE: every topic starts at medium. Right answer -> hard. Wrong answer -> easy. */
+function cur(){const t=S.n>>1,p=S.log[S.n-1];return{t,l:S.n%2?(p.ok?2:0):1}}
+function ask(){if(S.n>5)return show('result');const{t,l}=cur(),q=Q[t][l];busy=0;$('qn').textContent=`सवाल ${S.n+1} / 6: ${TOP[t]}`;
+ $('ql').innerHTML=`${LV[l]} ${[0,1,2].map(i=>`<i class="${i<=l?'on':''}"></i>`).join('')}`;$('qt').textContent=q.q;$('qfb').innerHTML='';bar(40+S.n*10);
+ $('qopts').innerHTML=mix(3).map(i=>`<button data-a="${i}">${esc(q.a[i])}</button>`).join('')}
+$('qopts').onclick=e=>{const b=e.target.closest('button');if(!b||busy)return;busy=1;const{t,l}=cur(),q=Q[t][l],ok=b.dataset.a==='0';S.log[S.n]={t,l,ok};
+ for(const x of $('qopts').children){x.disabled=true;if(x.dataset.a==='0')x.className='ok';else if(x===b)x.className='no'}
+ const nx=S.n%2?(S.n<5?'अब नया विषय।':''):ok?'अगला सवाल थोड़ा कठिन होगा।':'अगला सवाल इसी विषय पर आसान होगा।';
+ $('qfb').innerHTML=`<div class="fb"><b>${ok?'सही जवाब':'यह सही नहीं है'}</b><p>${esc(q.w)}</p>${nx?`<p><b>${nx}</b></p>`:''}</div><button class="go" id="nx" style="margin-top:14px">${S.n<5?'अगला सवाल':'नतीजा देखें'}</button>`;
+ $('nx').onclick=()=>{S.n++;ask();if(S.v==='quiz'){scrollTo(0,0);$('qt').focus({preventScroll:true})}};$('nx').scrollIntoView({block:'nearest'})};
+const state=t=>{const a=S.log[t*2],b=S.log[t*2+1];return!a||!b?'':a.ok&&b.ok?'मज़बूत':a.ok||b.ok?'अच्छी शुरुआत':'दोबारा सीखें'};
+function result(){$('rlist').innerHTML=TOP.map((x,t)=>`<div><span>${x}</span><b>${state(t)}</b></div>`).join('')}
+function hr(){$('bars').innerHTML=[[2,48],[1,36],[0,24]].map(([t,n])=>`<div class="row"><span><span>${TEN[t]}</span><b>${n/96*100}%</b></span><u><i style="width:${n/96*100}%"></i></u></div>`).join('');
+ $('path').innerHTML=S.log.length?S.log.map((x,i)=>`<p>${i+1}. ${TEN[x.t]}: ${LE[x.l]}, ${x.ok?'right':'wrong'}</p>`).join(''):'<p>No answers yet. Finish the six questions to see the path here.</p>'}
+const li=(a)=>`<ul>${a.map((x,i)=>`<li>${i?esc(x):`<b>${esc(x)}</b> ✓`}</li>`).join('')}</ul>`;
+$('rv').innerHTML=`<div class="rv"><h3 lang="en">Rooftop scenario</h3>${SC.map(o=>`<p>${o.ok?'✓ ':''}${esc(o.t)}<br>→ ${esc(o.f)}</p><p lang="en">${esc(o.e)}</p>`).join('')}</div>`+
+ Q.map((T,t)=>T.map((q,l)=>`<div class="rv"><h3 lang="en">${TEN[t]}: ${LE[l]}</h3><p>${esc(q.q)}</p>${li(q.a)}<p>${esc(q.w)}</p><div lang="en"><p>${esc(q.e[0])}</p>${li(q.e.slice(1))}<p>Basis: ${esc(q.s)}</p></div></div>`).join('')).join('');
+/* Read-aloud button appears only if the phone has a Hindi voice */
+if(window.speechSynthesis){const f=()=>{const v=speechSynthesis.getVoices().find(v=>/^hi/i.test(v.lang));$('say').hidden=!v;$('say').onclick=()=>{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance([$('qt').textContent,...[...$('qopts').children].map(b=>b.textContent)].join('। '));u.lang='hi-IN';u.voice=v;speechSynthesis.speak(u)}};f();speechSynthesis.onvoiceschanged=f}
+const reset=()=>{S={v:'start',n:0,log:[]};$('clip').currentTime=$('clip2').currentTime=0;history.replaceState(null,'',location.pathname);show('start')};
+$('again').onclick=$('again2').onclick=reset;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-to]');if(b)show(b.dataset.to)});
+/* Full video buttons: swap the short clip for the whole film, and back */
+const FT={};document.querySelectorAll('[data-full]').forEach(b=>{FT[b.dataset.full]=b.textContent;b.onclick=()=>{const v=$(b.dataset.full),short=b.dataset.full+'.mp4',full=v.getAttribute('src')===short;
+ v.src=full?b.dataset.src:short;b.textContent=full?'छोटा वीडियो देखें':FT[b.dataset.full];if(b.dataset.full==='clip2')$('fix').hidden=!full;v.play().catch(()=>{})}});
+const route=()=>{const h=location.hash.slice(1);if(h==='hr'||h==='review')show(h)};addEventListener('hashchange',route);
+const boot=d=>{if(d&&d.log){S=d;if(S.v==='quiz'&&S.log.length>S.n)S.n=S.log.length;show(S.v)}route()};
+const hot=window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>S);hot&&hot.ready?hot.ready(boot):boot(hot&&hot.data);
+}</script></body></html>
